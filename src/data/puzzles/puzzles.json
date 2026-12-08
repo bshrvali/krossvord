@@ -1,0 +1,1251 @@
+[
+ {
+  "id": "az-001",
+  "title": "Krossvord №1",
+  "difficulty": "easy",
+  "width": 9,
+  "height": 7,
+  "rows": [
+   "##Q#K#B#D",
+   "#ZAQATALA",
+   "##R#M#Y#S",
+   "##TEATR#T",
+   "##A#N#A#A",
+   "DİL#ÇƏMƏN",
+   "####A####"
+  ],
+  "across": [
+   {
+    "number": 5,
+    "direction": "across",
+    "row": 1,
+    "col": 1,
+    "length": 8,
+    "answer": "ZAQATALA",
+    "text": "Fındığı ilə məşhur şimal-qərb rayonu"
+   },
+   {
+    "number": 6,
+    "direction": "across",
+    "row": 3,
+    "col": 2,
+    "length": 5,
+    "answer": "TEATR",
+    "text": "Səhnədə tamaşa göstərilən sənət ocağı"
+   },
+   {
+    "number": 7,
+    "direction": "across",
+    "row": 5,
+    "col": 0,
+    "length": 3,
+    "answer": "DİL",
+    "text": "Dad bilən və danışmağa kömək edən üzv"
+   },
+   {
+    "number": 8,
+    "direction": "across",
+    "row": 5,
+    "col": 4,
+    "length": 5,
+    "answer": "ÇƏMƏN",
+    "text": "Otla və güllə örtülü düzənlik"
+   }
+  ],
+  "down": [
+   {
+    "number": 1,
+    "direction": "down",
+    "row": 0,
+    "col": 2,
+    "length": 6,
+    "answer": "QARTAL",
+    "text": "Yüksəkdə uçan yırtıcı quş"
+   },
+   {
+    "number": 2,
+    "direction": "down",
+    "row": 0,
+    "col": 4,
+    "length": 7,
+    "answer": "KAMANÇA",
+    "text": "Yayla çalınan simli musiqi aləti"
+   },
+   {
+    "number": 3,
+    "direction": "down",
+    "row": 0,
+    "col": 6,
+    "length": 6,
+    "answer": "BAYRAM",
+    "text": "Şənliklə qeyd olunan əlamətdar gün"
+   },
+   {
+    "number": 4,
+    "direction": "down",
+    "row": 0,
+    "col": 8,
+    "length": 6,
+    "answer": "DASTAN",
+    "text": "Aşıqların danışdığı qəhrəmanlıq əsəri"
+   }
+  ],
+  "date": "2026-12-01"
+ },
+ {
+  "id": "az-002",
+  "title": "Krossvord №2",
+  "difficulty": "easy",
+  "width": 8,
+  "height": 9,
+  "rows": [
+   "XƏRİTƏ##",
+   "####Ə###",
+   "##BAYRAQ",
+   "##U#Y##O",
+   "TORPAQ#Y",
+   "Ü#U#R##U",
+   "LƏNKƏRAN",
+   "K#######",
+   "Ü#######"
+  ],
+  "across": [
+   {
+    "number": 1,
+    "direction": "across",
+    "row": 0,
+    "col": 0,
+    "length": 6,
+    "answer": "XƏRİTƏ",
+    "text": "Yer səthinin kağız üzərində təsviri"
+   },
+   {
+    "number": 3,
+    "direction": "across",
+    "row": 2,
+    "col": 2,
+    "length": 6,
+    "answer": "BAYRAQ",
+    "text": "Dövlətin rəmzi olan parça"
+   },
+   {
+    "number": 5,
+    "direction": "across",
+    "row": 4,
+    "col": 0,
+    "length": 6,
+    "answer": "TORPAQ",
+    "text": "Əkinçinin becərdiyi yer qatı"
+   },
+   {
+    "number": 6,
+    "direction": "across",
+    "row": 6,
+    "col": 0,
+    "length": 8,
+    "answer": "LƏNKƏRAN",
+    "text": "Çayı və sitrus meyvələri ilə tanınan cənub şəhəri"
+   }
+  ],
+  "down": [
+   {
+    "number": 2,
+    "direction": "down",
+    "row": 0,
+    "col": 4,
+    "length": 7,
+    "answer": "TƏYYARƏ",
+    "text": "Göydə uçan nəqliyyat vasitəsi"
+   },
+   {
+    "number": 3,
+    "direction": "down",
+    "row": 2,
+    "col": 2,
+    "length": 5,
+    "answer": "BURUN",
+    "text": "Qoxu bilmə orqanı"
+   },
+   {
+    "number": 4,
+    "direction": "down",
+    "row": 2,
+    "col": 7,
+    "length": 5,
+    "answer": "QOYUN",
+    "text": "Yunu qırxılan ev heyvanı"
+   },
+   {
+    "number": 5,
+    "direction": "down",
+    "row": 4,
+    "col": 0,
+    "length": 5,
+    "answer": "TÜLKÜ",
+    "text": "Nağıllarda hiyləgərlik rəmzi"
+   }
+  ],
+  "date": "2026-12-02"
+ },
+ {
+  "id": "az-003",
+  "title": "Krossvord №3",
+  "difficulty": "medium",
+  "width": 11,
+  "height": 10,
+  "rows": [
+   "###KİTAB###",
+   "###Ü###A###",
+   "###L#QULAQ#",
+   "GECƏ#O#A#A#",
+   "Ö##KABAB#R#",
+   "YAZ##U#AŞIQ",
+   "Ç####S#N#Ş#",
+   "A####T###Q#",
+   "Y###CANAVAR",
+   "#####N#####"
+  ],
+  "across": [
+   {
+    "number": 1,
+    "direction": "across",
+    "row": 0,
+    "col": 3,
+    "length": 5,
+    "answer": "KİTAB",
+    "text": "Oxumaq üçün istifadə olunan nəşr"
+   },
+   {
+    "number": 3,
+    "direction": "across",
+    "row": 2,
+    "col": 5,
+    "length": 5,
+    "answer": "QULAQ",
+    "text": "Eşitmə orqanı"
+   },
+   {
+    "number": 5,
+    "direction": "across",
+    "row": 3,
+    "col": 0,
+    "length": 4,
+    "answer": "GECƏ",
+    "text": "Qaranlıq vaxt"
+   },
+   {
+    "number": 6,
+    "direction": "across",
+    "row": 4,
+    "col": 3,
+    "length": 5,
+    "answer": "KABAB",
+    "text": "Kömür üstündə şişdə bişən ət"
+   },
+   {
+    "number": 7,
+    "direction": "across",
+    "row": 5,
+    "col": 0,
+    "length": 3,
+    "answer": "YAZ",
+    "text": "İlin oyanış fəsli"
+   },
+   {
+    "number": 8,
+    "direction": "across",
+    "row": 5,
+    "col": 7,
+    "length": 4,
+    "answer": "AŞIQ",
+    "text": "Saz çalıb dastan söyləyən sənətkar"
+   },
+   {
+    "number": 9,
+    "direction": "across",
+    "row": 8,
+    "col": 4,
+    "length": 7,
+    "answer": "CANAVAR",
+    "text": "Sürü halında ov edən boz yırtıcı"
+   }
+  ],
+  "down": [
+   {
+    "number": 1,
+    "direction": "down",
+    "row": 0,
+    "col": 3,
+    "length": 5,
+    "answer": "KÜLƏK",
+    "text": "Havanın hərəkəti"
+   },
+   {
+    "number": 2,
+    "direction": "down",
+    "row": 0,
+    "col": 7,
+    "length": 7,
+    "answer": "BALABAN",
+    "text": "Yastı müştüklü nəfəsli çalğı aləti"
+   },
+   {
+    "number": 3,
+    "direction": "down",
+    "row": 2,
+    "col": 5,
+    "length": 8,
+    "answer": "QOBUSTAN",
+    "text": "Qayaüstü rəsmləri ilə məşhur məkan"
+   },
+   {
+    "number": 4,
+    "direction": "down",
+    "row": 2,
+    "col": 9,
+    "length": 7,
+    "answer": "QARIŞQA",
+    "text": "Özündən ağır yük daşıyan kiçik həşərat"
+   },
+   {
+    "number": 5,
+    "direction": "down",
+    "row": 3,
+    "col": 0,
+    "length": 6,
+    "answer": "GÖYÇAY",
+    "text": "Nar bayramı ilə tanınan rayon"
+   }
+  ],
+  "date": "2026-12-03"
+ },
+ {
+  "id": "az-004",
+  "title": "Krossvord №4",
+  "difficulty": "easy",
+  "width": 7,
+  "height": 9,
+  "rows": [
+   "####X##",
+   "PƏNCƏRƏ",
+   "A#A#Z#R",
+   "X#X#Ə#İ",
+   "L#ÇÖRƏK",
+   "ARI####",
+   "V#V####",
+   "AĞAC###",
+   "##N####"
+  ],
+  "across": [
+   {
+    "number": 2,
+    "direction": "across",
+    "row": 1,
+    "col": 0,
+    "length": 7,
+    "answer": "PƏNCƏRƏ",
+    "text": "Otağa işıq düşən şüşəli yer"
+   },
+   {
+    "number": 5,
+    "direction": "across",
+    "row": 4,
+    "col": 2,
+    "length": 5,
+    "answer": "ÇÖRƏK",
+    "text": "Süfrənin müqəddəs neməti"
+   },
+   {
+    "number": 6,
+    "direction": "across",
+    "row": 5,
+    "col": 0,
+    "length": 3,
+    "answer": "ARI",
+    "text": "Pətəkdə yaşayan zəhmətkeş həşərat"
+   },
+   {
+    "number": 7,
+    "direction": "across",
+    "row": 7,
+    "col": 0,
+    "length": 4,
+    "answer": "AĞAC",
+    "text": "Gövdəsi və budaqları olan bitki"
+   }
+  ],
+  "down": [
+   {
+    "number": 1,
+    "direction": "down",
+    "row": 0,
+    "col": 4,
+    "length": 5,
+    "answer": "XƏZƏR",
+    "text": "Azərbaycanın şərqində yerləşən dəniz"
+   },
+   {
+    "number": 2,
+    "direction": "down",
+    "row": 1,
+    "col": 0,
+    "length": 7,
+    "answer": "PAXLAVA",
+    "text": "Romb şəklində kəsilən bayram şirniyyatı"
+   },
+   {
+    "number": 3,
+    "direction": "down",
+    "row": 1,
+    "col": 2,
+    "length": 8,
+    "answer": "NAXÇIVAN",
+    "text": "Möminə Xatın türbəsinin yerləşdiyi şəhər"
+   },
+   {
+    "number": 4,
+    "direction": "down",
+    "row": 1,
+    "col": 6,
+    "length": 4,
+    "answer": "ƏRİK",
+    "text": "Çəyirdəkli, sarı-narıncı yay meyvəsi"
+   }
+  ],
+  "date": "2026-12-04"
+ },
+ {
+  "id": "az-005",
+  "title": "Krossvord №5",
+  "difficulty": "medium",
+  "width": 10,
+  "height": 11,
+  "rows": [
+   "####D#S#P#",
+   "###KƏPƏNƏK",
+   "####R#M#L#",
+   "###QƏBƏLƏ#",
+   "##M###N#N#",
+   "#FÜZULİ#G#",
+   "##Ə##Ə####",
+   "##L##Y#Ü##",
+   "BÜLBÜL#R##",
+   "##İ##ƏMƏK#",
+   "ŞİMŞƏK#K##"
+  ],
+  "across": [
+   {
+    "number": 4,
+    "direction": "across",
+    "row": 1,
+    "col": 3,
+    "length": 7,
+    "answer": "KƏPƏNƏK",
+    "text": "Rəngli qanadlı həşərat"
+   },
+   {
+    "number": 5,
+    "direction": "across",
+    "row": 3,
+    "col": 3,
+    "length": 6,
+    "answer": "QƏBƏLƏ",
+    "text": "Qafqaz Albaniyasının qədim paytaxtı"
+   },
+   {
+    "number": 7,
+    "direction": "across",
+    "row": 5,
+    "col": 1,
+    "length": 6,
+    "answer": "FÜZULİ",
+    "text": "Leyli və Məcnun poemasını yazan şair"
+   },
+   {
+    "number": 10,
+    "direction": "across",
+    "row": 8,
+    "col": 0,
+    "length": 6,
+    "answer": "BÜLBÜL",
+    "text": "Gülə aşiq sayılan nəğməkar quş"
+   },
+   {
+    "number": 11,
+    "direction": "across",
+    "row": 9,
+    "col": 5,
+    "length": 4,
+    "answer": "ƏMƏK",
+    "text": "Zəhmət sözünün sinonimi"
+   },
+   {
+    "number": 12,
+    "direction": "across",
+    "row": 10,
+    "col": 0,
+    "length": 6,
+    "answer": "ŞİMŞƏK",
+    "text": "Tufan zamanı göydə çaxan işıq"
+   }
+  ],
+  "down": [
+   {
+    "number": 1,
+    "direction": "down",
+    "row": 0,
+    "col": 4,
+    "length": 4,
+    "answer": "DƏRƏ",
+    "text": "Dağlar arasındakı çökək yer"
+   },
+   {
+    "number": 2,
+    "direction": "down",
+    "row": 0,
+    "col": 6,
+    "length": 6,
+    "answer": "SƏMƏNİ",
+    "text": "Bayram süfrəsində cücərdilən buğda"
+   },
+   {
+    "number": 3,
+    "direction": "down",
+    "row": 0,
+    "col": 8,
+    "length": 6,
+    "answer": "PƏLƏNG",
+    "text": "Zolaqlı iri yırtıcı"
+   },
+   {
+    "number": 6,
+    "direction": "down",
+    "row": 4,
+    "col": 2,
+    "length": 7,
+    "answer": "MÜƏLLİM",
+    "text": "Dərs deyən şəxs"
+   },
+   {
+    "number": 8,
+    "direction": "down",
+    "row": 5,
+    "col": 5,
+    "length": 6,
+    "answer": "LƏYLƏK",
+    "text": "Hündür yerdə yuva quran uzunayaqlı quş"
+   },
+   {
+    "number": 9,
+    "direction": "down",
+    "row": 7,
+    "col": 7,
+    "length": 4,
+    "answer": "ÜRƏK",
+    "text": "Qanı bədənə vuran orqan"
+   }
+  ],
+  "date": "2026-12-05"
+ },
+ {
+  "id": "az-006",
+  "title": "Krossvord №6",
+  "difficulty": "hard",
+  "width": 11,
+  "height": 11,
+  "rows": [
+   "####D######",
+   "###GƏNCƏ###",
+   "##Q#F#E####",
+   "#SAAT#YAĞIŞ",
+   "##F#Ə#R###A",
+   "A#QARDAŞ##H",
+   "R#A###N#V#D",
+   "MUZEY##BABA",
+   "U##L####Q#Ğ",
+   "DOLMA#ÜMİD#",
+   "########F##"
+  ],
+  "across": [
+   {
+    "number": 2,
+    "direction": "across",
+    "row": 1,
+    "col": 3,
+    "length": 5,
+    "answer": "GƏNCƏ",
+    "text": "Nizaminin doğulduğu şəhər"
+   },
+   {
+    "number": 5,
+    "direction": "across",
+    "row": 3,
+    "col": 1,
+    "length": 4,
+    "answer": "SAAT",
+    "text": "Vaxtı göstərən cihaz"
+   },
+   {
+    "number": 6,
+    "direction": "across",
+    "row": 3,
+    "col": 6,
+    "length": 5,
+    "answer": "YAĞIŞ",
+    "text": "Buluddan damla-damla tökülən yağıntı"
+   },
+   {
+    "number": 9,
+    "direction": "across",
+    "row": 5,
+    "col": 2,
+    "length": 6,
+    "answer": "QARDAŞ",
+    "text": "Bacının oğlan doğması"
+   },
+   {
+    "number": 11,
+    "direction": "across",
+    "row": 7,
+    "col": 0,
+    "length": 5,
+    "answer": "MUZEY",
+    "text": "Tarixi eksponatların saxlandığı yer"
+   },
+   {
+    "number": 13,
+    "direction": "across",
+    "row": 7,
+    "col": 7,
+    "length": 4,
+    "answer": "BABA",
+    "text": "Atanın və ya ananın atası"
+   },
+   {
+    "number": 14,
+    "direction": "across",
+    "row": 9,
+    "col": 0,
+    "length": 5,
+    "answer": "DOLMA",
+    "text": "Yarpağa bükülən ətli yemək"
+   },
+   {
+    "number": 15,
+    "direction": "across",
+    "row": 9,
+    "col": 6,
+    "length": 4,
+    "answer": "ÜMİD",
+    "text": "Yaxşı nəticəyə olan inam"
+   }
+  ],
+  "down": [
+   {
+    "number": 1,
+    "direction": "down",
+    "row": 0,
+    "col": 4,
+    "length": 6,
+    "answer": "DƏFTƏR",
+    "text": "Şagirdin yazı yazdığı vərəqlər toplusu"
+   },
+   {
+    "number": 3,
+    "direction": "down",
+    "row": 1,
+    "col": 6,
+    "length": 6,
+    "answer": "CEYRAN",
+    "text": "Şirvan düzlərinin zərif heyvanı"
+   },
+   {
+    "number": 4,
+    "direction": "down",
+    "row": 2,
+    "col": 2,
+    "length": 6,
+    "answer": "QAFQAZ",
+    "text": "Xəzərlə Qara dəniz arasındakı dağlıq bölgə"
+   },
+   {
+    "number": 7,
+    "direction": "down",
+    "row": 3,
+    "col": 10,
+    "length": 6,
+    "answer": "ŞAHDAĞ",
+    "text": "Qışda xizək həvəskarlarının üz tutduğu dağ"
+   },
+   {
+    "number": 8,
+    "direction": "down",
+    "row": 5,
+    "col": 0,
+    "length": 5,
+    "answer": "ARMUD",
+    "text": "İncəbelli çay stəkanı onun adını daşıyır"
+   },
+   {
+    "number": 10,
+    "direction": "down",
+    "row": 6,
+    "col": 8,
+    "length": 5,
+    "answer": "VAQİF",
+    "text": "XVIII əsr şairi Molla Pənahın təxəllüsü"
+   },
+   {
+    "number": 12,
+    "direction": "down",
+    "row": 7,
+    "col": 3,
+    "length": 3,
+    "answer": "ELM",
+    "text": "Təbiət və cəmiyyət haqqında sistemli bilik"
+   }
+  ],
+  "date": "2026-12-06"
+ },
+ {
+  "id": "az-007",
+  "title": "Krossvord №7",
+  "difficulty": "easy",
+  "width": 8,
+  "height": 6,
+  "rows": [
+   "##G##N#N",
+   "#LÖVHƏ#İ",
+   "##Y##SAZ",
+   "##GƏMİ#A",
+   "##Ö##M#M",
+   "BAL#PİTİ"
+  ],
+  "across": [
+   {
+    "number": 4,
+    "direction": "across",
+    "row": 1,
+    "col": 1,
+    "length": 5,
+    "answer": "LÖVHƏ",
+    "text": "Sinifdə təbaşirlə yazılan səth"
+   },
+   {
+    "number": 5,
+    "direction": "across",
+    "row": 2,
+    "col": 5,
+    "length": 3,
+    "answer": "SAZ",
+    "text": "Aşığın sinəsində çaldığı alət"
+   },
+   {
+    "number": 6,
+    "direction": "across",
+    "row": 3,
+    "col": 2,
+    "length": 4,
+    "answer": "GƏMİ",
+    "text": "Dənizdə üzən nəqliyyat vasitəsi"
+   },
+   {
+    "number": 7,
+    "direction": "across",
+    "row": 5,
+    "col": 0,
+    "length": 3,
+    "answer": "BAL",
+    "text": "Arının hazırladığı şirin nemət"
+   },
+   {
+    "number": 8,
+    "direction": "across",
+    "row": 5,
+    "col": 4,
+    "length": 4,
+    "answer": "PİTİ",
+    "text": "Saxsı qabda bişirilən Şəki xörəyi"
+   }
+  ],
+  "down": [
+   {
+    "number": 1,
+    "direction": "down",
+    "row": 0,
+    "col": 2,
+    "length": 6,
+    "answer": "GÖYGÖL",
+    "text": "1139-cu il zəlzələsindən sonra yaranmış göl"
+   },
+   {
+    "number": 2,
+    "direction": "down",
+    "row": 0,
+    "col": 5,
+    "length": 6,
+    "answer": "NƏSİMİ",
+    "text": "Hürufilik ideyalarını tərənnüm edən XIV əsr şairi"
+   },
+   {
+    "number": 3,
+    "direction": "down",
+    "row": 0,
+    "col": 7,
+    "length": 6,
+    "answer": "NİZAMİ",
+    "text": "Xəmsə müəllifi olan dahi şair"
+   }
+  ],
+  "date": "2026-12-07"
+ },
+ {
+  "id": "az-008",
+  "title": "Krossvord №8",
+  "difficulty": "medium",
+  "width": 11,
+  "height": 9,
+  "rows": [
+   "##D########",
+   "#KOROĞLU###",
+   "##V########",
+   "Y#ŞAMAXI###",
+   "ATA#U#O##Q#",
+   "R#NAĞARA#A#",
+   "P###A#U##V#",
+   "AXŞAM#ZAMAN",
+   "Q##T#####L#"
+  ],
+  "across": [
+   {
+    "number": 2,
+    "direction": "across",
+    "row": 1,
+    "col": 1,
+    "length": 7,
+    "answer": "KOROĞLU",
+    "text": "Qıratın sahibi olan xalq qəhrəmanı"
+   },
+   {
+    "number": 4,
+    "direction": "across",
+    "row": 3,
+    "col": 2,
+    "length": 6,
+    "answer": "ŞAMAXI",
+    "text": "Astrofizika rəsədxanasının yerləşdiyi rayon"
+   },
+   {
+    "number": 7,
+    "direction": "across",
+    "row": 4,
+    "col": 0,
+    "length": 3,
+    "answer": "ATA",
+    "text": "Ailənin kişi valideyni"
+   },
+   {
+    "number": 9,
+    "direction": "across",
+    "row": 5,
+    "col": 2,
+    "length": 6,
+    "answer": "NAĞARA",
+    "text": "Əllə çalınan zərb aləti"
+   },
+   {
+    "number": 10,
+    "direction": "across",
+    "row": 7,
+    "col": 0,
+    "length": 5,
+    "answer": "AXŞAM",
+    "text": "Gün batan vaxt"
+   },
+   {
+    "number": 12,
+    "direction": "across",
+    "row": 7,
+    "col": 6,
+    "length": 5,
+    "answer": "ZAMAN",
+    "text": "Keçmiş, indi və gələcəyin axarı"
+   }
+  ],
+  "down": [
+   {
+    "number": 1,
+    "direction": "down",
+    "row": 0,
+    "col": 2,
+    "length": 6,
+    "answer": "DOVŞAN",
+    "text": "Uzunqulaq cəld heyvan"
+   },
+   {
+    "number": 3,
+    "direction": "down",
+    "row": 3,
+    "col": 0,
+    "length": 6,
+    "answer": "YARPAQ",
+    "text": "Payızda saralıb tökülür"
+   },
+   {
+    "number": 5,
+    "direction": "down",
+    "row": 3,
+    "col": 4,
+    "length": 5,
+    "answer": "MUĞAM",
+    "text": "Azərbaycan klassik musiqi janrı"
+   },
+   {
+    "number": 6,
+    "direction": "down",
+    "row": 3,
+    "col": 6,
+    "length": 5,
+    "answer": "XORUZ",
+    "text": "Səhəri banlayaraq xəbər verən quş"
+   },
+   {
+    "number": 8,
+    "direction": "down",
+    "row": 4,
+    "col": 9,
+    "length": 5,
+    "answer": "QAVAL",
+    "text": "Xanəndənin əlində tutduğu zərb aləti"
+   },
+   {
+    "number": 11,
+    "direction": "down",
+    "row": 7,
+    "col": 3,
+    "length": 2,
+    "answer": "AT",
+    "text": "Qarabağ cinsi ilə məşhur minik heyvanı"
+   }
+  ],
+  "date": "2026-12-08"
+ },
+ {
+  "id": "az-009",
+  "title": "Krossvord №9",
+  "difficulty": "hard",
+  "width": 11,
+  "height": 10,
+  "rows": [
+   "###G######F",
+   "DƏNİZ##M##I",
+   "A##L##VƏTƏN",
+   "ŞUŞA###K##D",
+   "#L#SƏNƏT##I",
+   "ADA##O#ƏL#Q",
+   "#U###V#B###",
+   "ÜZEYİR#####",
+   "###A#U#####",
+   "#PAYIZ#####"
+  ],
+  "across": [
+   {
+    "number": 3,
+    "direction": "across",
+    "row": 1,
+    "col": 0,
+    "length": 5,
+    "answer": "DƏNİZ",
+    "text": "Duzlu sulu böyük su hövzəsi"
+   },
+   {
+    "number": 5,
+    "direction": "across",
+    "row": 2,
+    "col": 6,
+    "length": 5,
+    "answer": "VƏTƏN",
+    "text": "İnsanın doğma yurdu"
+   },
+   {
+    "number": 6,
+    "direction": "across",
+    "row": 3,
+    "col": 0,
+    "length": 4,
+    "answer": "ŞUŞA",
+    "text": "Qarabağın mədəniyyət beşiyi sayılan şəhər"
+   },
+   {
+    "number": 8,
+    "direction": "across",
+    "row": 4,
+    "col": 3,
+    "length": 5,
+    "answer": "SƏNƏT",
+    "text": "Rəssamlıq və musiqinin ümumi adı"
+   },
+   {
+    "number": 10,
+    "direction": "across",
+    "row": 5,
+    "col": 0,
+    "length": 3,
+    "answer": "ADA",
+    "text": "Hər tərəfi su ilə əhatə olunmuş quru"
+   },
+   {
+    "number": 11,
+    "direction": "across",
+    "row": 5,
+    "col": 7,
+    "length": 2,
+    "answer": "ƏL",
+    "text": "Barmaqları olan bədən üzvü"
+   },
+   {
+    "number": 12,
+    "direction": "across",
+    "row": 7,
+    "col": 0,
+    "length": 6,
+    "answer": "ÜZEYİR",
+    "text": "Koroğlu operasını yazan Hacıbəylinin adı"
+   },
+   {
+    "number": 14,
+    "direction": "across",
+    "row": 9,
+    "col": 1,
+    "length": 5,
+    "answer": "PAYIZ",
+    "text": "Xəzan fəsli"
+   }
+  ],
+  "down": [
+   {
+    "number": 1,
+    "direction": "down",
+    "row": 0,
+    "col": 3,
+    "length": 5,
+    "answer": "GİLAS",
+    "text": "Yayın əvvəlində yetişən şirin qırmızı meyvə"
+   },
+   {
+    "number": 2,
+    "direction": "down",
+    "row": 0,
+    "col": 10,
+    "length": 6,
+    "answer": "FINDIQ",
+    "text": "Kiçik girdə çərəz"
+   },
+   {
+    "number": 3,
+    "direction": "down",
+    "row": 1,
+    "col": 0,
+    "length": 3,
+    "answer": "DAŞ",
+    "text": "Bərk təbii süxur parçası"
+   },
+   {
+    "number": 4,
+    "direction": "down",
+    "row": 1,
+    "col": 7,
+    "length": 6,
+    "answer": "MƏKTƏB",
+    "text": "Şagirdlərin təhsil aldığı yer"
+   },
+   {
+    "number": 7,
+    "direction": "down",
+    "row": 3,
+    "col": 1,
+    "length": 5,
+    "answer": "ULDUZ",
+    "text": "Gecə səmada sayrışan cisim"
+   },
+   {
+    "number": 9,
+    "direction": "down",
+    "row": 4,
+    "col": 5,
+    "length": 6,
+    "answer": "NOVRUZ",
+    "text": "Yazın gəlişini bildirən bayram"
+   },
+   {
+    "number": 13,
+    "direction": "down",
+    "row": 7,
+    "col": 3,
+    "length": 3,
+    "answer": "YAY",
+    "text": "İlin ən isti fəsli"
+   }
+  ],
+  "date": "2026-12-09"
+ },
+ {
+  "id": "az-010",
+  "title": "Krossvord №10",
+  "difficulty": "hard",
+  "width": 11,
+  "height": 10,
+  "rows": [
+   "########A##",
+   "########N##",
+   "#D#S#BULAQ#",
+   "QUBA#U###A#",
+   "#M#BALIQ#T#",
+   "#A#İ#U#O#AY",
+   "#NAR#DAĞ#R#",
+   "##Ç####A###",
+   "##A##SÜLH##",
+   "KÖRPÜ######"
+  ],
+  "across": [
+   {
+    "number": 4,
+    "direction": "across",
+    "row": 2,
+    "col": 5,
+    "length": 5,
+    "answer": "BULAQ",
+    "text": "Yerdən qaynayıb çıxan su mənbəyi"
+   },
+   {
+    "number": 6,
+    "direction": "across",
+    "row": 3,
+    "col": 0,
+    "length": 4,
+    "answer": "QUBA",
+    "text": "Almaları ilə məşhur şimal rayonu"
+   },
+   {
+    "number": 7,
+    "direction": "across",
+    "row": 4,
+    "col": 3,
+    "length": 5,
+    "answer": "BALIQ",
+    "text": "Suda üzgəcləri ilə üzən canlı"
+   },
+   {
+    "number": 9,
+    "direction": "across",
+    "row": 5,
+    "col": 9,
+    "length": 2,
+    "answer": "AY",
+    "text": "Yerin təbii peyki"
+   },
+   {
+    "number": 10,
+    "direction": "across",
+    "row": 6,
+    "col": 1,
+    "length": 3,
+    "answer": "NAR",
+    "text": "İçi dənə-dənə qırmızı meyvə"
+   },
+   {
+    "number": 12,
+    "direction": "across",
+    "row": 6,
+    "col": 5,
+    "length": 3,
+    "answer": "DAĞ",
+    "text": "Ətrafdan xeyli hündür yer forması"
+   },
+   {
+    "number": 13,
+    "direction": "across",
+    "row": 8,
+    "col": 5,
+    "length": 4,
+    "answer": "SÜLH",
+    "text": "Müharibənin əksi"
+   },
+   {
+    "number": 14,
+    "direction": "across",
+    "row": 9,
+    "col": 0,
+    "length": 5,
+    "answer": "KÖRPÜ",
+    "text": "Çayın bir sahilindən o birinə yol"
+   }
+  ],
+  "down": [
+   {
+    "number": 1,
+    "direction": "down",
+    "row": 0,
+    "col": 8,
+    "length": 3,
+    "answer": "ANA",
+    "text": "Övladı dünyaya gətirən qadın"
+   },
+   {
+    "number": 2,
+    "direction": "down",
+    "row": 2,
+    "col": 1,
+    "length": 5,
+    "answer": "DUMAN",
+    "text": "Yerə enən, görməni azaldan ağ örtük"
+   },
+   {
+    "number": 3,
+    "direction": "down",
+    "row": 2,
+    "col": 3,
+    "length": 5,
+    "answer": "SABİR",
+    "text": "Hophopnamə müəllifi"
+   },
+   {
+    "number": 4,
+    "direction": "down",
+    "row": 2,
+    "col": 5,
+    "length": 5,
+    "answer": "BULUD",
+    "text": "Göydə üzən su buxarı topası"
+   },
+   {
+    "number": 5,
+    "direction": "down",
+    "row": 2,
+    "col": 9,
+    "length": 5,
+    "answer": "QATAR",
+    "text": "Relslər üzərində hərəkət edən nəqliyyat"
+   },
+   {
+    "number": 8,
+    "direction": "down",
+    "row": 4,
+    "col": 7,
+    "length": 5,
+    "answer": "QOĞAL",
+    "text": "Duzlu və ədviyyəli bayram kökəsi"
+   },
+   {
+    "number": 11,
+    "direction": "down",
+    "row": 6,
+    "col": 2,
+    "length": 4,
+    "answer": "AÇAR",
+    "text": "Qıfılı açan alət"
+   }
+  ],
+  "date": "2026-12-10"
+ }
+]

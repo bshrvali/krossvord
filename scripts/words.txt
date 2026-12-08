@@ -1,0 +1,160 @@
+BAKI|Azərbaycanın paytaxtı
+XƏZƏR|Azərbaycanın şərqində yerləşən dəniz
+QOBUSTAN|Qayaüstü rəsmləri ilə məşhur məkan
+KİTAB|Oxumaq üçün istifadə olunan nəşr
+DƏNİZ|Duzlu sulu böyük su hövzəsi
+ŞƏKİ|Xan sarayı ilə tanınan şəhər
+GƏNCƏ|Nizaminin doğulduğu şəhər
+ŞUŞA|Qarabağın mədəniyyət beşiyi sayılan şəhər
+KÜR|Azərbaycanın ən uzun çayı
+ARAZ|Azərbaycanın cənub sərhədi boyunca axan çay
+QUBA|Almaları ilə məşhur şimal rayonu
+ŞAMAXI|Astrofizika rəsədxanasının yerləşdiyi rayon
+LƏNKƏRAN|Çayı və sitrus meyvələri ilə tanınan cənub şəhəri
+NAXÇIVAN|Möminə Xatın türbəsinin yerləşdiyi şəhər
+ZAQATALA|Fındığı ilə məşhur şimal-qərb rayonu
+QƏBƏLƏ|Qafqaz Albaniyasının qədim paytaxtı
+GÖYGÖL|1139-cu il zəlzələsindən sonra yaranmış göl
+GÖYÇAY|Nar bayramı ilə tanınan rayon
+ŞAHDAĞ|Qışda xizək həvəskarlarının üz tutduğu dağ
+QAFQAZ|Xəzərlə Qara dəniz arasındakı dağlıq bölgə
+MUĞAM|Azərbaycan klassik musiqi janrı
+AŞIQ|Saz çalıb dastan söyləyən sənətkar
+TAR|Muğam üçlüyünün mizrabla çalınan aləti
+KAMANÇA|Yayla çalınan simli musiqi aləti
+BALABAN|Yastı müştüklü nəfəsli çalğı aləti
+NAĞARA|Əllə çalınan zərb aləti
+QAVAL|Xanəndənin əlində tutduğu zərb aləti
+SAZ|Aşığın sinəsində çaldığı alət
+XALÇA|İlmə-ilmə toxunan naxışlı döşəmə örtüyü
+NOVRUZ|Yazın gəlişini bildirən bayram
+SƏMƏNİ|Bayram süfrəsində cücərdilən buğda
+PAXLAVA|Romb şəklində kəsilən bayram şirniyyatı
+QOĞAL|Duzlu və ədviyyəli bayram kökəsi
+DOLMA|Yarpağa bükülən ətli yemək
+PLOV|Düyüdən bişirilən şah yemək
+PİTİ|Saxsı qabda bişirilən Şəki xörəyi
+KABAB|Kömür üstündə şişdə bişən ət
+NAR|İçi dənə-dənə qırmızı meyvə
+ALMA|Ağacda yetişən ən tanış meyvələrdən biri
+ARMUD|İncəbelli çay stəkanı onun adını daşıyır
+HEYVA|Büzüşdürücü dadlı sarı payız meyvəsi
+ÜZÜM|Salxımla yetişən meyvə
+ƏRİK|Çəyirdəkli, sarı-narıncı yay meyvəsi
+GİLAS|Yayın əvvəlində yetişən şirin qırmızı meyvə
+ƏNCİR|Mürəbbəsi sevilən, içi toxumlu meyvə
+QOZ|Bərk qabıqlı, ləpəli meyvə
+FINDIQ|Kiçik girdə çərəz
+ÇÖRƏK|Süfrənin müqəddəs neməti
+PENDİR|Süddən hazırlanan ağ ərzaq
+BAL|Arının hazırladığı şirin nemət
+SÜD|İnəkdən sağılan ağ içki
+DUZ|Xörəyə dad verən ağ maddə
+GÜNƏŞ|Səhər doğub axşam batan göy cismi
+ULDUZ|Gecə səmada sayrışan cisim
+BULUD|Göydə üzən su buxarı topası
+YAĞIŞ|Buluddan damla-damla tökülən yağıntı
+QAR|Qışda lopa-lopa yağır
+KÜLƏK|Havanın hərəkəti
+ŞİMŞƏK|Tufan zamanı göydə çaxan işıq
+DUMAN|Yerə enən, görməni azaldan ağ örtük
+ÇİÇƏK|Bitkinin ətirli, rəngli hissəsi
+AĞAC|Gövdəsi və budaqları olan bitki
+YARPAQ|Payızda saralıb tökülür
+MEŞƏ|Sıx ağaclıq sahə
+DAĞ|Ətrafdan xeyli hündür yer forması
+DƏRƏ|Dağlar arasındakı çökək yer
+ÇƏMƏN|Otla və güllə örtülü düzənlik
+BULAQ|Yerdən qaynayıb çıxan su mənbəyi
+GÖL|Hər tərəfi quru ilə əhatə olunmuş su hövzəsi
+ADA|Hər tərəfi su ilə əhatə olunmuş quru
+SƏHRA|Yağıntısı çox az olan geniş ərazi
+TORPAQ|Əkinçinin becərdiyi yer qatı
+DALĞA|Dənizdə küləyin qaldırdığı su
+QARTAL|Yüksəkdə uçan yırtıcı quş
+CEYRAN|Şirvan düzlərinin zərif heyvanı
+PƏLƏNG|Zolaqlı iri yırtıcı
+ŞİR|Heyvanlar şahı sayılan yırtıcı
+AYI|Qış yuxusuna gedən iri heyvan
+CANAVAR|Sürü halında ov edən boz yırtıcı
+TÜLKÜ|Nağıllarda hiyləgərlik rəmzi
+DOVŞAN|Uzunqulaq cəld heyvan
+BALIQ|Suda üzgəcləri ilə üzən canlı
+ARI|Pətəkdə yaşayan zəhmətkeş həşərat
+QARIŞQA|Özündən ağır yük daşıyan kiçik həşərat
+KƏPƏNƏK|Rəngli qanadlı həşərat
+DƏVƏ|Səhra gəmisi adlanan heyvan
+İNƏK|Süd verən iri ev heyvanı
+QOYUN|Yunu qırxılan ev heyvanı
+XORUZ|Səhəri banlayaraq xəbər verən quş
+LƏYLƏK|Hündür yerdə yuva quran uzunayaqlı quş
+BÜLBÜL|Gülə aşiq sayılan nəğməkar quş
+AT|Qarabağ cinsi ilə məşhur minik heyvanı
+QƏLƏM|Yazı yazmaq üçün alət
+DƏFTƏR|Şagirdin yazı yazdığı vərəqlər toplusu
+MƏKTƏB|Şagirdlərin təhsil aldığı yer
+MÜƏLLİM|Dərs deyən şəxs
+DƏRS|Zənglə başlayıb zənglə bitən məşğələ
+LÖVHƏ|Sinifdə təbaşirlə yazılan səth
+XƏRİTƏ|Yer səthinin kağız üzərində təsviri
+SAAT|Vaxtı göstərən cihaz
+AÇAR|Qıfılı açan alət
+QAPI|Evə giriş yeri
+PƏNCƏRƏ|Otağa işıq düşən şüşəli yer
+KÖRPÜ|Çayın bir sahilindən o birinə yol
+QALA|Qədimdə müdafiə üçün tikilən istehkam
+MUZEY|Tarixi eksponatların saxlandığı yer
+TEATR|Səhnədə tamaşa göstərilən sənət ocağı
+ŞƏHƏR|Böyük yaşayış məntəqəsi
+KƏND|Əsasən əkinçiliklə məşğul olunan yaşayış yeri
+KÜÇƏ|Binalar arasından keçən yol
+GƏMİ|Dənizdə üzən nəqliyyat vasitəsi
+QATAR|Relslər üzərində hərəkət edən nəqliyyat
+TƏYYARƏ|Göydə uçan nəqliyyat vasitəsi
+DOST|Çətin gündə yanında olan adam
+SEVGİ|Ürəkdən bağlılıq hissi
+ÜMİD|Yaxşı nəticəyə olan inam
+ZAMAN|Keçmiş, indi və gələcəyin axarı
+ELM|Təbiət və cəmiyyət haqqında sistemli bilik
+SƏNƏT|Rəssamlıq və musiqinin ümumi adı
+ŞEİR|Misralardan ibarət bədii əsər
+NAĞIL|Biri var idi, biri yox idi ilə başlayır
+DASTAN|Aşıqların danışdığı qəhrəmanlıq əsəri
+BAYRAM|Şənliklə qeyd olunan əlamətdar gün
+TOY|Evlənmə şənliyi
+VƏTƏN|İnsanın doğma yurdu
+BAYRAQ|Dövlətin rəmzi olan parça
+SÜLH|Müharibənin əksi
+ƏMƏK|Zəhmət sözünün sinonimi
+NİZAMİ|Xəmsə müəllifi olan dahi şair
+FÜZULİ|Leyli və Məcnun poemasını yazan şair
+NƏSİMİ|Hürufilik ideyalarını tərənnüm edən XIV əsr şairi
+VAQİF|XVIII əsr şairi Molla Pənahın təxəllüsü
+SABİR|Hophopnamə müəllifi
+ÜZEYİR|Koroğlu operasını yazan Hacıbəylinin adı
+KOROĞLU|Qıratın sahibi olan xalq qəhrəmanı
+ANA|Övladı dünyaya gətirən qadın
+ATA|Ailənin kişi valideyni
+BACI|Qardaşın qız doğması
+QARDAŞ|Bacının oğlan doğması
+NƏNƏ|Nağıl danışan yaşlı qohum
+BABA|Atanın və ya ananın atası
+ÜRƏK|Qanı bədənə vuran orqan
+GÖZ|Görmə orqanı
+QULAQ|Eşitmə orqanı
+BURUN|Qoxu bilmə orqanı
+ƏL|Barmaqları olan bədən üzvü
+DİL|Dad bilən və danışmağa kömək edən üzv
+AY|Yerin təbii peyki
+YAZ|İlin oyanış fəsli
+YAY|İlin ən isti fəsli
+PAYIZ|Xəzan fəsli
+QIŞ|İlin ən soyuq fəsli
+SƏHƏR|Günün başlanğıcı
+AXŞAM|Gün batan vaxt
+GECƏ|Qaranlıq vaxt
+İŞIQ|Qaranlığı aradan qaldıran şüa
+OD|Yandıran alov
+SU|Həyatın əsası olan maye
+DAŞ|Bərk təbii süxur parçası
+QUM|Çimərliyi örtən narın dənəciklər
